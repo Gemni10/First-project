@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <center>
+    <div class="card" style="width: 18rem;">
+  <img src="{% static 'images/vk.jpg' %}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">King Kolhi🐐</h5>
+    <p class="card-text">Kohli was the captain of the 2008 U19 World Cup winning team and was a crucial member of the teams that won 2011 ODI World Cup, 2013 Champions Trophy, 2024 T20 World Cup, and 2025 Champions Trophy.</p>
+  </div>
+  <ul class="list-group list-group-flush">
+    <li class="list-group-item">T20 Avg:52</li>
+    <li class="list-group-item">Odi Avg:55</li>
+    <li class="list-group-item">Test Avg:57</li>
+  </ul>
+  <div class="card-body">
+    <a href="https://en.wikipedia.org/wiki/Virat_Kohli" class="card-link">About Virat</a>
+    <a href="https://www.espncricinfo.com/cricketers/virat-kohli-253802/tests-odi-t20-records" class="card-link">About HIs records</a>
+  </div>
+
+  <!-- Example single danger button -->
+<div class="btn-group">
+  <button type="button" class="btn btn-success dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Higest Score
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+  </center>
+</div>
+</body>
+</html>
